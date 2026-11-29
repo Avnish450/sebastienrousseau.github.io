@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:38:51.916096+00:00",
+  "generated_at": "2026-11-29T11:49:36.213378+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -7,7 +7,7 @@
       "description": "Generate and validate ISO 20022 payment files (pain.001 v03-v12, pain.008) from CSV, SQLite, JSON, or Parquet. XSD and SEPA scheme validation, pain.002 and camt.053 parsers and builders, plus a CLI, REST API, MCP server, and LSP server for editor diagnostics. 🐍",
       "homepage": "http://docs.pain001.com/",
       "stars": 50,
-      "forks": 17,
+      "forks": 16,
       "watchers": 5,
       "open_issues": 1,
       "language": "Python",
@@ -47,7 +47,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-11-28T09:32:14Z",
+      "pushed_at": "2026-11-29T10:55:01Z",
       "created_at": "2023-11-08T09:38:15Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/bankstatementparser"
@@ -64,7 +64,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-28T09:37:37Z",
+      "pushed_at": "2026-11-29T11:30:51Z",
       "created_at": "2024-06-01T09:02:40Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/nalufx"
@@ -179,11 +179,11 @@
       "stars": 6,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 1,
+      "open_issues": 0,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-28T09:56:00Z",
+      "pushed_at": "2026-11-29T11:39:04Z",
       "created_at": "2023-12-05T12:11:11Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/rlg"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-27T04:51:18Z",
+      "pushed_at": "2026-11-29T04:44:18Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -302,7 +302,7 @@
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-28T09:41:21Z",
+      "pushed_at": "2026-11-29T11:46:17Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
