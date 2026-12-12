@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:23:16.175974+00:00",
+  "generated_at": "2026-12-12T18:00:13.358638+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -13,7 +13,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T14:16:27Z",
+      "pushed_at": "2026-12-12T08:46:01Z",
       "created_at": "2023-03-11T00:55:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/pain001"
@@ -60,11 +60,11 @@
       "stars": 1,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 4,
+      "open_issues": 3,
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-10T05:32:19Z",
+      "pushed_at": "2026-12-12T09:14:35Z",
       "created_at": "2024-06-01T09:02:40Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/nalufx"
@@ -94,11 +94,11 @@
       "stars": 49,
       "forks": 4,
       "watchers": 2,
-      "open_issues": 1,
+      "open_issues": 2,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:26:59Z",
+      "pushed_at": "2026-12-12T14:24:03Z",
       "created_at": "2023-11-18T19:33:06Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/kyberlib"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T04:56:04Z",
+      "pushed_at": "2026-12-12T15:54:02Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -264,11 +264,11 @@
       "stars": 9,
       "forks": 2,
       "watchers": 1,
-      "open_issues": 1,
+      "open_issues": 4,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-05T15:53:08Z",
+      "pushed_at": "2026-12-12T10:45:34Z",
       "created_at": "2022-05-13T11:32:00Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/crypto-service"
@@ -285,7 +285,7 @@
       "language": "Stylus",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-06T17:05:02Z",
+      "pushed_at": "2026-12-12T13:09:58Z",
       "created_at": "2021-06-01T10:57:18Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -302,7 +302,7 @@
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T18:40:28Z",
+      "pushed_at": "2026-12-12T15:15:30Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
