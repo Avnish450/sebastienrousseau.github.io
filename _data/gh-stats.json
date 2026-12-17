@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:14:10.852937+00:00",
+  "generated_at": "2026-12-17T09:40:32.433224+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -94,11 +94,11 @@
       "stars": 50,
       "forks": 4,
       "watchers": 2,
-      "open_issues": 2,
+      "open_issues": 0,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-16T12:06:06Z",
+      "pushed_at": "2026-12-17T09:29:34Z",
       "created_at": "2023-11-18T19:33:06Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/kyberlib"
@@ -149,7 +149,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T13:43:37Z",
+      "pushed_at": "2026-12-16T23:49:13Z",
       "created_at": "2023-02-09T08:48:09Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dtt"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-16T04:43:46Z",
+      "pushed_at": "2026-12-17T04:43:55Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -281,11 +281,11 @@
       "stars": 3,
       "forks": 2,
       "watchers": 1,
-      "open_issues": 0,
+      "open_issues": 1,
       "language": "Stylus",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-13T16:45:47Z",
+      "pushed_at": "2026-12-16T19:26:14Z",
       "created_at": "2021-06-01T10:57:18Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -302,7 +302,7 @@
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-16T14:06:44Z",
+      "pushed_at": "2026-12-17T08:34:47Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
