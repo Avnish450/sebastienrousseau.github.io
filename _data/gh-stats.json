@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:40:32.433224+00:00",
+  "generated_at": "2026-12-18T09:28:08.763394+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -60,11 +60,11 @@
       "stars": 1,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 1,
+      "open_issues": 4,
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-16T05:33:16Z",
+      "pushed_at": "2026-12-18T05:33:26Z",
       "created_at": "2024-06-01T09:02:40Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/nalufx"
@@ -81,7 +81,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-06T19:23:43Z",
+      "pushed_at": "2026-12-17T17:00:06Z",
       "created_at": "2023-12-26T19:53:03Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/qrc"
@@ -94,11 +94,11 @@
       "stars": 50,
       "forks": 4,
       "watchers": 2,
-      "open_issues": 0,
+      "open_issues": 1,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T09:29:34Z",
+      "pushed_at": "2026-12-17T23:52:38Z",
       "created_at": "2023-11-18T19:33:06Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/kyberlib"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T04:43:55Z",
+      "pushed_at": "2026-12-18T04:49:36Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -281,11 +281,11 @@
       "stars": 3,
       "forks": 2,
       "watchers": 1,
-      "open_issues": 1,
+      "open_issues": 0,
       "language": "Stylus",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-16T19:26:14Z",
+      "pushed_at": "2026-12-18T08:35:28Z",
       "created_at": "2021-06-01T10:57:18Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/skeletonic-stylus"
@@ -298,11 +298,11 @@
       "stars": 85,
       "forks": 16,
       "watchers": 4,
-      "open_issues": 1,
+      "open_issues": 0,
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T08:34:47Z",
+      "pushed_at": "2026-12-18T08:56:53Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
@@ -319,7 +319,7 @@
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T14:18:48Z",
+      "pushed_at": "2026-12-17T17:00:08Z",
       "created_at": "2023-05-04T08:12:38Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/vrd"
