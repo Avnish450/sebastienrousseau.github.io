@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:25:03.719447+00:00",
+  "generated_at": "2026-12-22T10:03:42.174375+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-21T09:46:11Z",
+      "pushed_at": "2026-12-22T04:48:25Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -213,11 +213,11 @@
       "stars": 2,
       "forks": 0,
       "watchers": 0,
-      "open_issues": 2,
+      "open_issues": 4,
       "language": "C++",
       "license": "AGPL-3.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-21T06:25:27Z",
+      "pushed_at": "2026-12-21T14:38:24Z",
       "created_at": "2026-01-28T17:52:31Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/euxis"
