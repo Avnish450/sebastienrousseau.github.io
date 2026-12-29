@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:15:19.198177+00:00",
+  "generated_at": "2026-12-29T10:48:43.675380+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -71,7 +71,7 @@
     },
     {
       "slug": "sebastienrousseau/qrc",
-      "name": "qrc",
+      "name": "beonux-qr",
       "description": "A fast, safe Rust library for styled, branded QR codes: PNG/JPG/GIF/SVG output, module shapes, structured payloads (vCard, Wi-Fi, MeCard, EMVCo), logo overlays, offline art-QR, and WASM bindings.",
       "homepage": "https://qrclib.com",
       "stars": 15,
@@ -81,10 +81,10 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T17:00:06Z",
+      "pushed_at": "2026-12-29T10:47:58Z",
       "created_at": "2023-12-26T19:53:03Z",
       "archived": false,
-      "html_url": "https://github.com/sebastienrousseau/qrc"
+      "html_url": "https://github.com/beonux/beonux-qr"
     },
     {
       "slug": "sebastienrousseau/kyberlib",
@@ -111,11 +111,11 @@
       "stars": 22,
       "forks": 2,
       "watchers": 1,
-      "open_issues": 3,
+      "open_issues": 4,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T09:09:45Z",
+      "pushed_at": "2026-12-29T10:38:19Z",
       "created_at": "2023-02-10T22:43:19Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/hsh"
@@ -132,7 +132,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T14:14:32Z",
+      "pushed_at": "2026-12-29T10:44:52Z",
       "created_at": "2023-02-06T22:12:37Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/cmn"
@@ -145,11 +145,11 @@
       "stars": 7,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 2,
+      "open_issues": 1,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T09:09:10Z",
+      "pushed_at": "2026-12-29T10:18:55Z",
       "created_at": "2023-02-09T08:48:09Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dtt"
@@ -179,11 +179,11 @@
       "stars": 6,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 3,
+      "open_issues": 4,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T09:47:15Z",
+      "pushed_at": "2026-12-29T10:38:22Z",
       "created_at": "2023-12-05T12:11:11Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/rlg"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T09:29:53Z",
+      "pushed_at": "2026-12-29T04:54:00Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -213,11 +213,11 @@
       "stars": 2,
       "forks": 0,
       "watchers": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "language": "C++",
       "license": "AGPL-3.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T06:27:03Z",
+      "pushed_at": "2026-12-28T14:38:20Z",
       "created_at": "2026-01-28T17:52:31Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/euxis"
@@ -298,11 +298,11 @@
       "stars": 88,
       "forks": 16,
       "watchers": 4,
-      "open_issues": 6,
+      "open_issues": 1,
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T11:13:56Z",
+      "pushed_at": "2026-12-29T10:33:04Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
@@ -315,11 +315,11 @@
       "stars": 5,
       "forks": 0,
       "watchers": 0,
-      "open_issues": 2,
+      "open_issues": 3,
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-28T09:04:24Z",
+      "pushed_at": "2026-12-29T10:38:16Z",
       "created_at": "2023-05-04T08:12:38Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/vrd"
