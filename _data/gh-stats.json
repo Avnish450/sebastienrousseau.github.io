@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:41:14.218644+00:00",
+  "generated_at": "2027-01-01T10:56:29.378206+00:00",
   "repos": [
     {
       "slug": "sebastienrousseau/pain001",
@@ -30,7 +30,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T10:04:01Z",
+      "pushed_at": "2026-12-31T13:49:09Z",
       "created_at": "2026-03-21T14:46:50Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/pacs008"
@@ -47,7 +47,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T10:06:12Z",
+      "pushed_at": "2026-12-31T13:49:25Z",
       "created_at": "2023-11-08T09:38:15Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/bankstatementparser"
@@ -60,11 +60,11 @@
       "stars": 1,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 4,
+      "open_issues": 5,
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T05:33:09Z",
+      "pushed_at": "2027-01-01T05:51:14Z",
       "created_at": "2024-06-01T09:02:40Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/nalufx"
@@ -81,7 +81,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T10:30:22Z",
+      "pushed_at": "2027-01-01T02:12:02Z",
       "created_at": "2023-12-26T19:53:03Z",
       "archived": false,
       "html_url": "https://github.com/beonux/beonux-qr"
@@ -200,7 +200,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T04:52:45Z",
+      "pushed_at": "2027-01-01T04:44:13Z",
       "created_at": "2023-03-14T08:46:48Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/static-site-generator"
@@ -298,11 +298,11 @@
       "stars": 88,
       "forks": 16,
       "watchers": 4,
-      "open_issues": 6,
+      "open_issues": 2,
       "language": "Shell",
       "license": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T10:08:29Z",
+      "pushed_at": "2027-01-01T10:54:11Z",
       "created_at": "2015-02-16T14:15:57Z",
       "archived": false,
       "html_url": "https://github.com/sebastienrousseau/dotfiles"
